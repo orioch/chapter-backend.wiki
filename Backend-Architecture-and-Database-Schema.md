@@ -1,7 +1,5 @@
 
-# Expanded Backend Architecture and Database Schema for Book Reading and Audiobook App
-
-## Expanded File Structure of the Node.js App
+## File Structure of the Node.js App
 
 ```
 my-book-app/
@@ -28,7 +26,7 @@ my-book-app/
 └── package.json               # Node project manifest listing dependencies, scripts, and project metadata.
 ```
 
-## Expanded Database Schema
+## Database Schema
 
 ### User Model (models/user.js)
 - Detailed Schema Explanation:
